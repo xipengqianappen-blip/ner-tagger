@@ -1,0 +1,213 @@
+Apple B-ORG
+CEO O
+Tim B-PER
+Cook I-PER
+announced O
+new O
+products O
+in O
+San B-LOC
+Francisco I-LOC
+. O
+
+Google B-ORG
+hired O
+John B-PER
+Smith I-PER
+from O
+MIT B-ORG
+. O
+
+The O
+United B-LOC
+Nations I-ORG
+held O
+a O
+meeting O
+in O
+Geneva B-LOC
+. O
+
+Elon B-PER
+Musk I-PER
+founded O
+SpaceX B-ORG
+and O
+Tesla B-ORG
+. O
+
+Microsoft B-ORG
+announced O
+a O
+partnership O
+with O
+OpenAI B-ORG
+in O
+Seattle B-LOC
+. O
+
+President O
+Biden B-PER
+visited O
+London B-LOC
+to O
+meet O
+King O
+Charles B-PER
+. O
+
+Amazon B-ORG
+opened O
+a O
+new O
+office O
+in O
+Tokyo B-LOC
+, O
+Japan B-LOC
+. O
+
+The O
+European B-MISC
+Union I-MISC
+approved O
+new O
+regulations O
+in O
+Brussels B-LOC
+. O
+
+Dr. O
+Sarah B-PER
+Chen I-PER
+joined O
+Stanford B-ORG
+University I-ORG
+as O
+a O
+professor O
+. O
+
+FIFA B-ORG
+announced O
+the O
+World B-MISC
+Cup I-MISC
+will O
+be O
+held O
+in O
+Morocco B-LOC
+. O
+
+Netflix B-ORG
+released O
+a O
+documentary O
+about O
+climate O
+change O
+. O
+
+Mark B-PER
+Zuckerberg I-PER
+presented O
+Meta B-ORG
+'s O
+new O
+AI O
+features O
+. O
+
+The O
+Nobel B-MISC
+Prize I-MISC
+ceremony O
+took O
+place O
+in O
+Stockholm B-LOC
+, O
+Sweden B-LOC
+. O
+
+Samsung B-ORG
+and O
+TSMC B-ORG
+are O
+competing O
+in O
+chip O
+manufacturing O
+. O
+
+Angela B-PER
+Merkel I-PER
+gave O
+a O
+speech O
+at O
+the O
+Bundestag B-ORG
+in O
+Berlin B-LOC
+. O
+
+JPMorgan B-ORG
+Chase I-ORG
+reported O
+strong O
+quarterly O
+earnings O
+on O
+Wall B-LOC
+Street I-LOC
+. O
+
+Lionel B-PER
+Messi I-PER
+scored O
+for O
+Inter B-ORG
+Miami I-ORG
+in O
+the O
+MLS B-MISC
+match O
+. O
+
+The O
+Olympics B-MISC
+will O
+take O
+place O
+in O
+Paris B-LOC
+, O
+France B-LOC
+in O
+2024 O
+. O
+
+Sundar B-PER
+Pichai I-PER
+leads O
+Alphabet B-ORG
+from O
+Mountain B-LOC
+View I-LOC
+. O
+
+WHO B-ORG
+issued O
+a O
+global O
+health O
+advisory O
+from O
+its O
+headquarters O
+in O
+Geneva B-LOC
+. O
+

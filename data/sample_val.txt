@@ -1,0 +1,46 @@
+Jeff B-PER
+Bezos I-PER
+founded O
+Amazon B-ORG
+in O
+Seattle B-LOC
+. O
+
+The O
+Premier B-MISC
+League I-MISC
+match O
+was O
+held O
+in O
+Manchester B-LOC
+. O
+
+IBM B-ORG
+researchers O
+published O
+a O
+paper O
+at O
+NeurIPS B-MISC
+. O
+
+Pope O
+Francis B-PER
+visited O
+the O
+Vatican B-LOC
+. O
+
+Toyota B-ORG
+announced O
+new O
+electric O
+vehicles O
+at O
+the O
+Tokyo B-LOC
+Motor I-LOC
+Show I-LOC
+. O
+

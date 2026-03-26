@@ -1,0 +1,24 @@
+# NER Training Configuration
+# Optimized for M1 Mac with 8GB RAM
+
+model:
+  name: "prajjwal1/bert-tiny"
+  dropout: 0.1
+
+training:
+  epochs: 10
+  batch_size: 16
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_seq_length: 128
+  gradient_accumulation_steps: 2
+
+data:
+  train_path: "data/sample_train.txt"
+  val_path: "data/sample_val.txt"
+
+output:
+  checkpoint_dir: "checkpoints"
+  log_dir: "logs"
+  save_best_only: true
