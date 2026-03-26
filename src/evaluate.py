@@ -39,11 +39,7 @@ def decode_predictions(logits, labels, attention_mask):
         true_tags = []
 
         for j in range(labels.shape[1]):
-            # BUG #3: condition is wrong — should be `labels[i][j] != IGNORE_INDEX`
-            # Using `attention_mask` instead means we include [CLS]/[SEP] tokens
-            # (which have attention_mask=1 but label=IGNORE_INDEX),
-            # introducing garbage predictions and inflating O-tag counts
-            if attention_mask[i][j] == 1:
+            if labels[i][j].item() != IGNORE_INDEX:
                 true_tags.append(ID2TAG[labels[i][j].item()])
                 pred_tags.append(ID2TAG[preds[i][j].item()])
 
