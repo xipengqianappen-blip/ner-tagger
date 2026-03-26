@@ -17,9 +17,7 @@ class NERModel(nn.Module):
 
         self.dropout = nn.Dropout(dropout)
 
-        # BUG #2: hidden_size * 2 is wrong — should be self.config.hidden_size
-        # This will cause a RuntimeError: mat1 and mat2 shapes cannot be multiplied
-        self.classifier = nn.Linear(self.config.hidden_size * 2, num_labels)
+        self.classifier = nn.Linear(self.config.hidden_size, num_labels)
 
     def forward(self, input_ids, attention_mask, labels=None):
         """

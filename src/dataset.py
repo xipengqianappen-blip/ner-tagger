@@ -96,11 +96,8 @@ class NERDataset(Dataset):
                 # First subword of a new word — use the original label
                 aligned_labels.append(tag_ids[word_id])
             else:
-                # Subsequent subword of the same word
-                # BUG #1: should be IGNORE_INDEX (-100) so loss ignores subword continuations
-                # Using the same label as the first subword inflates token count
-                # and teaches the model to predict B-tags on subword pieces
-                aligned_labels.append(tag_ids[word_id])
+                # Subsequent subword of the same word — ignore in loss
+                aligned_labels.append(IGNORE_INDEX)
             previous_word_id = word_id
 
         return {
