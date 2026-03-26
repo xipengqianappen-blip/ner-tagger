@@ -90,10 +90,8 @@ class NERPredictor:
                     "text": text[start_char:end_char],
                     "label": label,
                     "start": start_char,
-                    # BUG #4: should be `end_char` not `end_char + 1`
-                    # offset_mapping already gives the correct exclusive end index
-                    # adding +1 causes entity spans to include one extra character
-                    "end": end_char + 1,
+                    # FIX: offset_mapping already gives correct exclusive end index
+                    "end": end_char,
                 }
 
             elif tag.startswith("I-") and current_entity is not None:
@@ -101,7 +99,7 @@ class NERPredictor:
                 if label == current_entity["label"]:
                     # Extend current entity
                     current_entity["text"] = text[current_entity["start"]:end_char]
-                    current_entity["end"] = end_char + 1  # same bug propagated
+                    current_entity["end"] = end_char  # FIX: use correct end index
                 else:
                     # Label mismatch — close current, skip this token
                     entities.append(current_entity)
